@@ -139,7 +139,7 @@
 
   function carrega() {
     if (indice) return Promise.resolve(indice);
-    return fetch(P + "assets/busca.json")
+    return fetch(P + "assets/busca.json?v=" + (window.VERSAO || ""))
       .then(function (r) { return r.json(); })
       .then(function (d) { indice = d; return d; })
       .catch(function () { indice = []; return indice; });

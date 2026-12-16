@@ -24,7 +24,9 @@ body{
 }
 a{color:inherit;text-decoration:none}
 button{font-family:inherit;cursor:pointer}
-svg{width:100%;height:100%;display:block}
+svg{display:block;flex-shrink:0}
+.icone-btn svg{width:100%;height:100%}
+.card-icone svg{width:100%;height:100%}
 
 .app{display:flex;min-height:100vh}
 
@@ -105,6 +107,7 @@ svg{width:100%;height:100%;display:block}
 }
 .busca-disparo:hover{border-color:#cbd5e1;background:#f1f5f9}
 .busca-disparo svg{width:15px;height:15px;flex:0 0 15px}
+.nav-chevron svg{width:100%;height:100%}
 .busca-disparo span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 kbd{
   font-family:inherit;font-size:10.5px;font-weight:600;color:#64748b;
